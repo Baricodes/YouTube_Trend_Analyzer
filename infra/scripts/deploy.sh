@@ -65,7 +65,7 @@ parse_arguments() {
                 cat <<EOF
 Usage: $0 [OPTIONS]
 
-Deploy or update the Performance Analyzer infrastructure and Lambda functions.
+Deploy or update the YouTube Trend Analyzer infrastructure and Lambda functions.
 
 OPTIONS:
     --skip-build          Skip Docker image build and push steps

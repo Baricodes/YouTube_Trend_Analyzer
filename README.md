@@ -1,4 +1,4 @@
-# Performance Analyzer - YouTube Trending Content Idea Generator
+# YouTube Trend Analyzer - YouTube Trending Content Idea Generator
 
 An automated AWS serverless application that scrapes YouTube trending videos, generates AI-powered content ideas using Amazon Bedrock, and sends weekly email notifications to subscribers. The system is orchestrated by AWS Step Functions and runs on a scheduled basis.
 
@@ -158,7 +158,7 @@ Before you begin, ensure you have the following:
 
 ```bash
 git clone <repository-url>
-cd Performance_Analyzer
+cd YouTube_Trend_Analyzer
 ```
 
 ### 2. Configure AWS Credentials
@@ -385,7 +385,7 @@ Subscribers will receive email notifications containing:
 ## 📁 Project Structure
 
 ```
-Performance_Analyzer/
+YouTube_Trend_Analyzer/
 ├── infra/
 │   ├── scripts/
 │   │   ├── deploy.sh              # Main deployment script
