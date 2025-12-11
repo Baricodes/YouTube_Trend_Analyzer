@@ -1,0 +1,28 @@
+# Auto-generated Terraform variable files
+*.auto.tfvars
+lambda-image-tags.auto.tfvars
+
+# Terraform state files (CRITICAL - contains sensitive data)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+.terraform/
+.terraform.lock.hcl
+
+# Terraform variable files with actual values (keep .example files)
+*.tfvars
+!*.tfvars.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+

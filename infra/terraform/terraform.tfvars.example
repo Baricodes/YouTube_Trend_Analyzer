@@ -1,0 +1,18 @@
+# Example Terraform Variables File
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to version control
+
+# YouTube API Key (required)
+# Get your API key from: https://console.cloud.google.com/apis/credentials
+youtube_api_key = "YOUR_YOUTUBE_API_KEY_HERE"
+
+# Email Configuration (required)
+# Email address to send notifications from (must be verified in AWS SES)
+ses_from_email = "your-email@example.com"
+
+# Comma-separated list of email addresses to receive notifications
+subscribed_emails = "recipient1@example.com,recipient2@example.com"
+
+# Optional: Override default values
+# raw_bucket_name = "your-custom-bucket-name"
+# ideas_table_name = "your-custom-table-name"

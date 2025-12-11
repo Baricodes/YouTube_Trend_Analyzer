@@ -1,0 +1,4 @@
+requests>=2.32.0,<3.0.0
+# boto3 is available in the AWS Lambda runtime by default, but pinning enables local packaging/testing.
+boto3>=1.34.0,<2.0.0
+
